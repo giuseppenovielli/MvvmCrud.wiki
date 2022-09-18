@@ -8,7 +8,7 @@ BaseListPaginationAdvancedViewModel<TCellVM, TItemsRoot, TItem> : BaseListPagina
 You must inherit from the above class and specify:
 - TItem, the model that contains data
 - TCellVM, the cell ViewModel's class. This manage the cell's content. 
-It could be also BaseCellViewModel<TItem>
+It could be also ```BaseCellViewModel<TItem>``` if you don't want to create a custom class.
 
 
 Simply example:
