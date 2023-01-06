@@ -6,7 +6,7 @@ https://www.nuget.org/packages/MvvmCrud.Forms.Prism
 Install-Package MvvmCrud.Forms.Prism -Version 0.0.1
 ```
 
-into App.xaml.cs add the foolowing code
+into App.xaml.cs add the following code
 
 ```
 protected override void RegisterTypes(IContainerRegistry containerRegistry)
@@ -16,7 +16,7 @@ protected override void RegisterTypes(IContainerRegistry containerRegistry)
 ```
 
 ### MAUI (COMING SOON)
-into MauiProgram.cs add the foolowing code
+into MauiProgram.cs add the following code
 
 ```
 public static class MauiProgram
