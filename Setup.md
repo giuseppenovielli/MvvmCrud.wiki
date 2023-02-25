@@ -16,6 +16,11 @@ protected override void RegisterTypes(IContainerRegistry containerRegistry)
 ```
 
 ### MAUI
+Add nuget package it doesn't have platform specific references.
+https://www.nuget.org/packages/MvvmCrud.Maui.Prism
+```
+dotnet add package MvvmCrud.Maui.Prism --version 0.0.2
+```
 into MauiProgram.cs add the following code
 
 ```
