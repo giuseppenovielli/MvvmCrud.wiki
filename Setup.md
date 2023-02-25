@@ -15,7 +15,7 @@ protected override void RegisterTypes(IContainerRegistry containerRegistry)
 }
 ```
 
-### MAUI (COMING SOON)
+### MAUI
 into MauiProgram.cs add the following code
 
 ```
@@ -26,7 +26,6 @@ public static class MauiProgram
         var builder = MauiApp.CreateBuilder();
         builder
         .UseMauiApp<App>()
-        .UseMauiCommunityToolkit()
         .UsePrism(prism =>
 
             prism.RegisterTypes(containerRegistry =>
@@ -36,6 +35,8 @@ public static class MauiProgram
 
             .OnInitialized((IContainerProvider obj) => 
             {
+               //See Sample folder -> maui_net7
+               var mvvmCrud = new CustomMVVMCrud();
             })
 
             .OnAppStart(async navigationService =>
