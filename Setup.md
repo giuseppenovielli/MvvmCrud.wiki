@@ -1,6 +1,7 @@
 ### Xamarin.Forms
 
 Add nuget package only .net standard project, it doesn't have platform specific references.
+
 https://www.nuget.org/packages/MvvmCrud.Forms.Prism
 ```
 Install-Package MvvmCrud.Forms.Prism -Version 0.0.1
@@ -17,6 +18,7 @@ protected override void RegisterTypes(IContainerRegistry containerRegistry)
 
 ### MAUI
 Add nuget package it doesn't have platform specific references.
+
 https://www.nuget.org/packages/MvvmCrud.Maui.Prism
 ```
 dotnet add package MvvmCrud.Maui.Prism --version 0.0.2
